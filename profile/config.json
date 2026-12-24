@@ -1,0 +1,130 @@
+{
+  "login": "olzhasmaliq",
+  "displayName": "OLZHAS",
+  "fullName": "Olzhas Malik",
+  "role": "AI Engineer · Offline CV, Applied ML & Backend Systems",
+  "location": "Astana, Kazakhstan · Cardiff CS '29",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "leftRatio": 0.34,
+    "topRatio": 0.225,
+    "sizeRatio": 0.38
+  },
+  "useLiveLanguages": false,
+  "timeline": [
+    {
+      "hash": "a8f31c",
+      "branch": "HEAD -> main",
+      "prefix": "build:",
+      "message": "Offline PyTorch/timm CV & Telegram moderation @ BAITC / HackAlem AI",
+      "date": "present"
+    },
+    {
+      "hash": "7c2e90",
+      "prefix": "ship:",
+      "message": "Video Evidence Review Platform — DATATHON'26 × ForteBank Finalist",
+      "date": "2026"
+    },
+    {
+      "hash": "5b4d12",
+      "prefix": "feat:",
+      "message": "80k-card unsupervised anomaly ensemble — Mastercard Data Quest",
+      "date": "2026"
+    },
+    {
+      "hash": "3e91a4",
+      "prefix": "perf:",
+      "message": "Financial Covenant OCR & AST Engine — Halyk AI Challenge",
+      "date": "2026"
+    },
+    {
+      "hash": "1a04f8",
+      "prefix": "init:",
+      "message": "1st Place Taxi.KZ Case · Student Gov President @ Cardiff Univ. KZ",
+      "date": "2025–26"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "scikit-learn", "slug": "scikitlearn" },
+    { "name": "XGBoost", "slug": "xgboost" },
+    { "name": "pandas", "slug": "pandas" },
+    { "name": "NumPy", "slug": "numpy" },
+    { "name": "React", "slug": "react" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "pytest", "slug": "pytest" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Jupyter", "slug": "jupyter" }
+  ],
+  "benchmarks": [
+    { "label": "CPU Latency", "display": "99.6ms", "blocks": 8 },
+    { "label": "CV Recall", "display": "100%", "blocks": 10 },
+    { "label": "Test Suite", "display": "580+", "blocks": 9 },
+    { "label": "Cards Scored", "display": "80k", "blocks": 8 },
+    { "label": "Fraud PR-AUC", "display": "0.81", "blocks": 7 }
+  ],
+  "focusSplit": [
+    { "name": "Applied ML & CV", "percent": 40 },
+    { "name": "Python & FastAPI", "percent": 25 },
+    { "name": "Eval & Data Eng", "percent": 20 },
+    { "name": "React & Tooling", "percent": 15 }
+  ],
+  "projects": [
+    {
+      "name": "halyk-ai-challenge",
+      "url": "https://github.com/olzhasmaliq/halyk-ai-challenge",
+      "description": "Deterministic OCR/AST engine linking financial covenants to source-checked evidence.",
+      "tags": ["OCR/AST", "Decimal", "Public"],
+      "language": "Python"
+    },
+    {
+      "name": "nsfw-gore-cv-pipeline",
+      "url": "https://github.com/olzhasmaliq",
+      "description": "Local CPU PyTorch/timm moderation: 99.6 ms mean latency, 126/126 recall at 0.14% FPR.",
+      "tags": ["PyTorch", "CPU", "BAITC"],
+      "language": "Python"
+    },
+    {
+      "name": "video-evidence-platform",
+      "url": "https://github.com/olzhasmaliq",
+      "description": "Async FastAPI + PostgreSQL + local CV reviewer UI with timestamped evidence frames.",
+      "tags": ["FastAPI", "ForteBank", "Finalist"],
+      "language": "TypeScript"
+    },
+    {
+      "name": "card-anomaly-ensemble",
+      "url": "https://github.com/olzhasmaliq",
+      "description": "Unsupervised 40/35/15/10 ensemble scoring 80k cards (0.7905 ROC-AUC diagnostic CV).",
+      "tags": ["XGBoost", "IsoForest", "Mastercard"],
+      "language": "Python"
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "in/olzhasmalik",
+      "url": "https://linkedin.com/in/olzhasmalik",
+      "slug": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@olzhasmaliq",
+      "url": "https://github.com/olzhasmaliq",
+      "slug": "github"
+    },
+    {
+      "label": "Email",
+      "handle": "olzhas.malik@outlook.com",
+      "url": "mailto:olzhas.malik@outlook.com",
+      "slug": "maildotru"
+    }
+  ],
+  "footer": {
+    "command": "$ git push origin main",
+    "status": "Everything up-to-date · Astana, KZ"
+  }
+}
