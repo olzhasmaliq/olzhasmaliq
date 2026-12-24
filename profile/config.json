@@ -58,7 +58,7 @@
     { "name": "pytest", "slug": "pytest" },
     { "name": "Git", "slug": "git" },
     { "name": "GitHub", "slug": "github" },
-    { "name": "Jupyter", "slug": "jupyter" }
+    { "name": "Docker", "slug": "docker" }
   ],
   "benchmarks": [
     { "label": "CPU Latency", "display": "99.6ms", "blocks": 8 },
@@ -74,6 +74,13 @@
     { "name": "React & Tooling", "percent": 15 }
   ],
   "projects": [
+    {
+      "name": "docflow-kz",
+      "url": "https://github.com/olzhasmaliq/docflow-kz",
+      "description": "On-prem/cloud LangGraph + FastMCP agent for KZ/RU АВР: PII mask, injection shield & 30-doc CI evals.",
+      "tags": ["LangGraph", "FastMCP", "FastAPI"],
+      "language": "Python"
+    },
     {
       "name": "halyk-ai-challenge",
       "url": "https://github.com/olzhasmaliq/halyk-ai-challenge",
@@ -94,13 +101,6 @@
       "description": "Async FastAPI + PostgreSQL + local CV reviewer UI with timestamped evidence frames.",
       "tags": ["FastAPI", "ForteBank", "Finalist"],
       "language": "TypeScript"
-    },
-    {
-      "name": "card-anomaly-ensemble",
-      "url": "https://github.com/olzhasmaliq",
-      "description": "Unsupervised 40/35/15/10 ensemble scoring 80k cards (0.7905 ROC-AUC diagnostic CV).",
-      "tags": ["XGBoost", "IsoForest", "Mastercard"],
-      "language": "Python"
     }
   ],
   "links": [

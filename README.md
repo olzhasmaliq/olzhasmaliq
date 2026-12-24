@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/olzhasmaliq/halyk-ai-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img src="./profile/cards/project-1-dark.svg" alt="halyk-ai-challenge" width="49%"></picture></a>&nbsp;
-  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img src="./profile/cards/project-2-dark.svg" alt="nsfw-gore-cv-pipeline" width="49%"></picture></a>
+  <a href="https://github.com/olzhasmaliq/docflow-kz"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img src="./profile/cards/project-1-dark.svg" alt="docflow-kz" width="49%"></picture></a>&nbsp;
+  <a href="https://github.com/olzhasmaliq/halyk-ai-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img src="./profile/cards/project-2-dark.svg" alt="halyk-ai-challenge" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img src="./profile/cards/project-3-dark.svg" alt="video-evidence-platform" width="49%"></picture></a>&nbsp;
-  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img src="./profile/cards/project-4-dark.svg" alt="card-anomaly-ensemble" width="49%"></picture></a>
+  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img src="./profile/cards/project-3-dark.svg" alt="nsfw-gore-cv-pipeline" width="49%"></picture></a>&nbsp;
+  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img src="./profile/cards/project-4-dark.svg" alt="video-evidence-platform" width="49%"></picture></a>
 </p>
 
 <p align="center">
