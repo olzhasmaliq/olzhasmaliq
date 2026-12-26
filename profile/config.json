@@ -89,10 +89,10 @@
       "language": "Python"
     },
     {
-      "name": "halyk-ai-challenge",
-      "url": "https://github.com/olzhasmaliq/halyk-ai-challenge",
-      "description": "Deterministic OCR/AST engine linking financial covenants to source-checked evidence.",
-      "tags": ["OCR/AST", "Decimal", "Public"],
+      "name": "qazaqrag-prod",
+      "url": "https://github.com/olzhasmaliq/qazaqrag-prod",
+      "description": "KZ/RU/EN Hybrid RAG (pgvector HNSW + BM25 RRF + Rerank): 0.971 Recall@5, 0.978 Abst. F1, Langfuse & TG bot.",
+      "tags": ["pgvector", "FastAPI", "Langfuse"],
       "language": "Python"
     },
     {
