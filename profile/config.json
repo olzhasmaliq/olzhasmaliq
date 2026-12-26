@@ -65,7 +65,7 @@
     { "label": "CV Recall", "display": "100%", "blocks": 10 },
     { "label": "Test Suite", "display": "580+", "blocks": 9 },
     { "label": "Cards Scored", "display": "80k", "blocks": 8 },
-    { "label": "Fraud PR-AUC", "display": "0.81", "blocks": 7 }
+    { "label": "Score p95", "display": "4.2ms", "blocks": 10 }
   ],
   "focusSplit": [
     { "name": "Applied ML & CV", "percent": 40 },
@@ -77,8 +77,15 @@
     {
       "name": "docflow-kz",
       "url": "https://github.com/olzhasmaliq/docflow-kz",
-      "description": "On-prem/cloud LangGraph + FastMCP agent for KZ/RU АВР: PII mask, injection shield & 30-doc CI evals.",
+      "description": "KZ 2026 Tax & Contract↔АВР LangGraph + FastMCP agent: PII mask, 120-case Colab T4 evals & 0.909 F1.",
       "tags": ["LangGraph", "FastMCP", "FastAPI"],
+      "language": "Python"
+    },
+    {
+      "name": "fortescore-mlops",
+      "url": "https://github.com/olzhasmaliq/fortescore-mlops",
+      "description": "PostgreSQL 16 window SQL, LightGBM/CatBoost MLflow @champion, 4.2ms TreeSHAP EN/RU & Evidently drift.",
+      "tags": ["MLflow", "LightGBM", "PostgreSQL"],
       "language": "Python"
     },
     {
@@ -94,13 +101,6 @@
       "description": "Local CPU PyTorch/timm moderation: 99.6 ms mean latency, 126/126 recall at 0.14% FPR.",
       "tags": ["PyTorch", "CPU", "BAITC"],
       "language": "Python"
-    },
-    {
-      "name": "video-evidence-platform",
-      "url": "https://github.com/olzhasmaliq",
-      "description": "Async FastAPI + PostgreSQL + local CV reviewer UI with timestamped evidence frames.",
-      "tags": ["FastAPI", "ForteBank", "Finalist"],
-      "language": "TypeScript"
     }
   ],
   "links": [
