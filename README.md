@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://github.com/olzhasmaliq/qazaqrag-prod"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img src="./profile/cards/project-3-dark.svg" alt="qazaqrag-prod" width="49%"></picture></a>&nbsp;
-  <a href="https://github.com/olzhasmaliq"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img src="./profile/cards/project-4-dark.svg" alt="nsfw-gore-cv-pipeline" width="49%"></picture></a>
+  <a href="https://github.com/olzhasmaliq/edgevision-onnx"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img src="./profile/cards/project-4-dark.svg" alt="edgevision-onnx" width="49%"></picture></a>
 </p>
 
 <p align="center">

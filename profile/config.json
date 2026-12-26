@@ -96,10 +96,10 @@
       "language": "Python"
     },
     {
-      "name": "nsfw-gore-cv-pipeline",
-      "url": "https://github.com/olzhasmaliq",
-      "description": "Local CPU PyTorch/timm moderation: 99.6 ms mean latency, 126/126 recall at 0.14% FPR.",
-      "tags": ["PyTorch", "CPU", "BAITC"],
+      "name": "edgevision-onnx",
+      "url": "https://github.com/olzhasmaliq/edgevision-onnx",
+      "description": "Offline CPU PyTorch→ONNX INT8 QDQ engine: 3.89× smaller, 1.14ms p50, micro-batching & Prometheus.",
+      "tags": ["PyTorch", "ONNX INT8", "FastAPI"],
       "language": "Python"
     }
   ],
